@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://3marghanem03-source.github.io/caffino-jordan/sitemap.xml

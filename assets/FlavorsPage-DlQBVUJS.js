@@ -1,0 +1,1 @@
+import{j as s}from"./motion-C0jezAlo.js";import{u as a,F as o,s as r}from"./index-BSqMEkg9.js";import"./router-C7CpbGBH.js";import"./gsap-DjKJqAo0.js";function m(){return a({...r.seo.flavors,path:"/flavors"}),s.jsx(o,{variant:"page"})}export{m as default};

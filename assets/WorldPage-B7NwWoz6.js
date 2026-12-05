@@ -1,0 +1,1 @@
+import{j as o}from"./motion-C0jezAlo.js";import{u as r,W as t,s}from"./index-BSqMEkg9.js";import"./router-C7CpbGBH.js";import"./gsap-DjKJqAo0.js";function m(){return r({...s.seo.world,path:"/world"}),o.jsx(t,{variant:"page"})}export{m as default};

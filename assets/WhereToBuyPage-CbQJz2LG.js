@@ -1,0 +1,1 @@
+import{j as e}from"./motion-C0jezAlo.js";import{u as o,j as r,s as t}from"./index-BSqMEkg9.js";import"./router-C7CpbGBH.js";import"./gsap-DjKJqAo0.js";function p(){return o({...t.seo.buy,path:"/where-to-buy"}),e.jsx(r,{variant:"page"})}export{p as default};
